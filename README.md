@@ -51,10 +51,9 @@ I am passionate about developing software solutions and continuously improving m
 <p align="left"> <a href="https://www.linkedin.com/in/samuel-cromwell/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
 </p>
 
-### Badges
 
-<b>My GitHub Stats</b>
-<br>
-<img src="https://streak-stats.demolab.com?user=samuelcromwell&theme=default&hide_border=true" alt="samuelcromwell's GitHub Stats" />
-<a/>
+<!-- <b>My GitHub Stats</b> -->
+<!-- <br> -->
+<!-- <img src="https://streak-stats.demolab.com?user=samuelcromwell&theme=default&hide_border=true" alt="samuelcromwell's GitHub Stats" /> -->
+<!-- <a/> -->
 
